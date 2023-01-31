@@ -1,7 +1,7 @@
 ### Definition
 Instance variables are declared in a class, but outside a method. When space is allocated for an object in the heap, a slot for each instance variable value is created. Instance variables hold values that must be referenced by more than one method, constructor or block, or essential parts of an object's state that must be present throughout the class.
  
-### Coded Example below
+### Coded Example
 ````c++
 public class VariableExample{
    int myVariable;
