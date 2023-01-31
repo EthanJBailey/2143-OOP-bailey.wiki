@@ -13,10 +13,10 @@ friend class class_name;    // declared in the base class
 
 Like a friend class, a friend function can be granted special access to private and protected members of a class in C++. They are the non-member functions that can access and manipulate the private and protected members of the class for they are declared as friends.
 
-> A friend function can be:
->
-> - A global function
-> - A member function of another class
+A friend function can be:
+
+- A global function
+- A member function of another class
  
 <img src="https://github.com/EthanJBailey/2143-OOP-bailey/blob/main/Assignments/OOP_Primer/images/friend_functioninC.png" width=400>
 
