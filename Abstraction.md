@@ -4,10 +4,10 @@ Abstraction is selecting data from a larger pool to show only relevant details o
 <img src="https://github.com/EthanJBailey/2143-OOP-bailey/blob/main/Assignments/OOP_Primer/images/Abstraction.jpg" width=600>
 
 ## Types of Abstraction:
-1. Data abstraction – This type only shows the required information about the data and hides the unnecessary data.Data abstraction refers to providing only essential information about the data to the outside world, hiding the background details or implementation.
+1. Data abstraction – This type only shows the required information about the data and hides the unnecessary data. Data abstraction refers to providing only essential information about the data to the outside world, hiding the background details or implementation.
 2. Control Abstraction – This type only shows the required information about the implementation and hides unnecessary information.
 
-## **Coded Example below:**
+## Coded Example
 > Source: https://www.geeksforgeeks.org/abstraction-in-cpp/
 ````c++
 // C++ Program to Demonstrate the
