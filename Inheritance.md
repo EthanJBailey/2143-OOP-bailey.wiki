@@ -5,7 +5,7 @@ The capability of a class to derive properties and characteristics from another 
 - Super Class:The class whose properties are inherited by sub class is called Base Class or Super class.
 - Reusability: Inheritance supports the concept of “reusability”, i.e. when we want to create a new class and there is already a class that includes some of the code that we want, we can derive our new class from the existing class. By doing this, we are reusing the fields and methods of the existing class.
 
-### Types Of Inheritance:
+### Types of Inheritance:
 1. Single inheritance
 2. Multilevel inheritance
 3. Multiple inheritance
