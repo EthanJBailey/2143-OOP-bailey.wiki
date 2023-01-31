@@ -1,4 +1,3 @@
-# Abstraction
 Abstraction means displaying only essential information and hiding the details.
 Abstraction is selecting data from a larger pool to show only relevant details of the object to the user. It helps in reducing programming complexity and efforts. It is one of the most important concepts of OOPs. For example: 
 
