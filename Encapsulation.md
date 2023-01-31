@@ -6,7 +6,7 @@ The meaning of Encapsulation, is to make sure that "sensitive" data is hidden fr
 - It is considered good practice to declare your class attributes as private (as often as you can). Encapsulation ensures better control of your data, because you (or others) can change one part of the code without affecting other parts
 - Increased security of data
  
-### Coded Example Below
+### Coded Example
 ````c++
 #include <iostream>
 using namespace std;
