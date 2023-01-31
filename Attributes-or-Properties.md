@@ -5,6 +5,10 @@ Attributes and methods are basically variables and fucntions that belongs to the
 
 <img src="https://github.com/EthanJBailey/2143-OOP-bailey/blob/main/Assignments/OOP_Primer/images/Attributes_Properties.png" width=550>
 
+
+***
+
+
 **For example:**
 
 When each property of an object gets value, it is actually the concept of attributes. Let's look at an example using a Car:
