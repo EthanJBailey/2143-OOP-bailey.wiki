@@ -17,7 +17,7 @@ The capability of a class to derive properties and characteristics from another 
 <img src="https://github.com/EthanJBailey/2143-OOP-bailey/blob/main/Assignments/OOP_Primer/images/inheritance.png" width=350>
 
 
-### Coded Example below
+### Coded Example
  ````c++
 // C++ program to demonstrate implementation
 // of Inheritance
