@@ -7,7 +7,7 @@ A class is a way of organizing information about a type of data so a programmer 
 
 <img src="https://github.com/EthanJBailey/2143-OOP-bailey/blob/main/Assignments/OOP_Primer/images/Class.png" width=600>
 
-### Syntax:
+## Syntax:
 To create a class the _class_ keyword is used:
 ````c++
 class MyClass {       // The class
