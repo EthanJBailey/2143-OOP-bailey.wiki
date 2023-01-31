@@ -3,7 +3,7 @@ Attributes and methods are basically variables and fucntions that belongs to the
 
 **Properties** describe the characteristics of an object.
 
-<img src="https://github.com/EthanJBailey/2143-OOP-bailey/blob/main/Assignments/OOP_Primer/images/Attributes_Properties.png" width=350>
+<img src="https://github.com/EthanJBailey/2143-OOP-bailey/blob/main/Assignments/OOP_Primer/images/Attributes_Properties.png" width=550>
 
 **For example:**
 
