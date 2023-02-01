@@ -5,12 +5,14 @@
 You can, but you have to declare it beforehand:
 
 ````c++
-void myFunction(); //declaration!
-
+#include<stdio.h>
+void myFunction(); //prototype
 int main()
 {
-   myFunction() //use
+   myFunction(); //use 
 }
 
-void myFunction(){}  //definition
+myFunction(){ //definition 
+.......;
+}
 ````
